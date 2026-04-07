@@ -1,0 +1,218 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>AI Risk Analysis Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin: 50px auto;
+            width: 60%;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        .risk {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .high {
+            color: red;
+        }
+
+        .medium {
+            color: orange;
+        }
+
+        .low {
+            color: green;
+        }
+
+        .report-box {
+            text-align: left;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            white-space: pre-wrap;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🧠 AI Risk Analysis Report</h1>
+
+        <p class="risk">Risk Percentage: {{ risk }}%</p>
+
+        {% if risk > 60 %}
+            <p class="high">⚠️ High Risk</p>
+        {% elif risk > 30 %}
+            <p class="medium">⚠️ Medium Risk</p>
+        {% else %}
+            <p class="low">✅ Low Risk</p>
+        {% endif %}
+
+        <div class="report-box">
+            <pre>{{ report }}</pre>
+        </div>
+
+        <a href="/" class="btn">⬅ Go Back</a>
+    </div>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Risk Analysis Result</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e8f5e9, #fffde7);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin: 60px auto;
+            width: 55%;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            color: #2e7d32;
+            font-weight: 600;
+        }
+
+        .risk {
+            font-size: 28px;
+            font-weight: 600;
+            margin-top: 15px;
+            color: #33691e;
+        }
+
+        .high {
+            color: #d32f2f;
+            font-weight: 600;
+        }
+
+        .medium {
+            color: #f9a825;
+            font-weight: 600;
+        }
+
+        .low {
+            color: #2e7d32;
+            font-weight: 600;
+        }
+
+        .report-box {
+            text-align: left;
+            background: #f1f8e9;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 25px;
+            white-space: pre-wrap;
+            font-size: 15px;
+            line-height: 1.7;
+            border-left: 6px solid #aed581;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #66bb6a, #cddc39);
+            color: #1b5e20;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #43a047, #afb42b);
+            color: white;
+        }
+
+        /* subtle divider */
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #c5e1a5, transparent);
+            margin: 20px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🧠 AI Health Risk Report</h1>
+
+        <div class="divider"></div>
+
+        <p class="risk">Risk Percentage: {{ risk }}%</p>
+
+        {% if risk > 60 %}
+            <p class="high">⚠️ High Risk</p>
+        {% elif risk > 30 %}
+            <p class="medium">⚠️ Medium Risk</p>
+        {% else %}
+            <p class="low">✅ Low Risk</p>
+        {% endif %}
+
+        <div class="report-box">
+            <pre>{{ report }}</pre>
+        </div>
+
+        <a href="/" class="btn">⬅ Go Back</a>
+    </div>
+
+</body>
+</html>

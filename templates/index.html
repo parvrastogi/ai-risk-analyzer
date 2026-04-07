@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ECG AI Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>❤️ ECG Heart Disease Detector</h1>
+
+    <!-- ✅ FILE UPLOAD FORM -->
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="ecg_file" accept=".csv" required>
+        <br><br>
+        <button type="submit">Analyze ECG</button>
+    </form>
+
+    {% if result %}
+        <div class="result">
+            <h2>Diagnosis: {{ result }}</h2>
+        </div>
+    {% endif %}
+
+    {% if advice %}
+        <div class="advice">
+            <h3>🧠 AI Health Advice</h3>
+            <p>{{ advice }}</p>
+        </div>
+    {% endif %}
+    <form action="/analysis">
+    <button type="submit">Further Analysis</button>
+</form>
+</div>

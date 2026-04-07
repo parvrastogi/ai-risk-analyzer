@@ -1,0 +1,43 @@
+
+<h2>Health Risk Analyzer</h2>
+
+<form action="/analyze" method="POST">
+
+    <!-- Patient Info -->
+    <div class="section">
+        <h3>Patient Information</h3>
+
+        <div class="row">
+            <input type="number" name="age" placeholder="Age" required>
+            <input type="text" name="cholesterol" placeholder="Cholesterol Level">
+        </div>
+
+        <div class="row">
+            <select name="smoking">
+                <option value="" disabled selected>Smoking</option>
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+            </select>
+
+            <select name="alcohol">
+                <option value="" disabled selected>Alcohol</option>
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <select name="exercise">
+                <option value="" disabled selected>Exercise Level</option>
+                <option value="Low">Low</option>
+                <option value="Moderate">Moderate</option>
+                <option value="High">High</option>
+            </select>
+        </div>
+
+    </div>
+
+    <button type="submit">Analyze Risk</button>
+
+</form>
+
