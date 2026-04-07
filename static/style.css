@@ -1,0 +1,257 @@
+:root {
+    --bg-0: #f8faf7;
+    --bg-1: #eef8d8;
+    --card: #ffffff;
+    --text-strong: #1b2b20;
+    --text-muted: #55625a;
+    --green: #2f8f49;
+    --green-deep: #256f39;
+    --yellow: #f0cb4f;
+    --yellow-soft: #fbf1c8;
+    --line: #dce8d8;
+    --danger: #cc3a3a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: var(--text-strong);
+    background:
+        radial-gradient(circle at top right, #fff4c8 0%, transparent 32%),
+        radial-gradient(circle at left top, #e2f4c9 0%, transparent 34%),
+        linear-gradient(135deg, var(--bg-0), #fdfdf7 45%, var(--bg-1));
+    min-height: 100vh;
+}
+
+.page-shell {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 48px 20px;
+}
+
+.card {
+    width: min(100%, 760px);
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 34px;
+    box-shadow: 0 18px 42px rgba(37, 111, 57, 0.1);
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid #e9dfb6;
+    color: #66551b;
+    background: var(--yellow-soft);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    line-height: 1.15;
+}
+
+h3 {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    color: var(--green-deep);
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    font-size: 1rem;
+}
+
+.form-stack {
+    display: grid;
+    gap: 16px;
+}
+
+.section {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+    background: #fcfef8;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.row:last-child {
+    margin-bottom: 0;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group.full {
+    grid-column: 1 / -1;
+}
+
+.input-label,
+label {
+    font-size: 0.92rem;
+    color: #304338;
+    font-weight: 500;
+}
+
+input,
+select,
+button {
+    font: inherit;
+}
+
+input,
+select {
+    border: 1px solid #cdddcc;
+    border-radius: 10px;
+    padding: 11px 12px;
+    background: #fff;
+    color: var(--text-strong);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--green);
+    box-shadow: 0 0 0 4px rgba(47, 143, 73, 0.12);
+}
+
+button {
+    border: 0;
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: #15301f;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(135deg, #f4d657, #e8be2f);
+    box-shadow: 0 8px 18px rgba(232, 190, 47, 0.35);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 20px rgba(232, 190, 47, 0.4);
+}
+
+.link-row,
+.actions {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ghost-link {
+    text-decoration: none;
+    color: var(--green-deep);
+    border: 1px solid #cbe1c9;
+    background: #f8fff6;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-weight: 500;
+}
+
+.center-link {
+    text-align: center;
+}
+
+.result-block,
+.advice-block,
+.report-box {
+    margin-top: 18px;
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--green);
+    background: #fbfef8;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.result-block h2,
+.advice-block h3 {
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+}
+
+.result-block p,
+.advice-block p,
+.report-box {
+    color: #2f4537;
+    line-height: 1.6;
+}
+
+.risk {
+    margin-top: 6px;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+.risk span {
+    color: var(--green-deep);
+    font-weight: 700;
+}
+
+.risk-pill {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.risk-pill.high {
+    color: #7e1212;
+    background: #ffe5e5;
+}
+
+.risk-pill.medium {
+    color: #7a5a00;
+    background: #fff2cc;
+}
+
+.risk-pill.low {
+    color: #1f6a33;
+    background: #e2f7e6;
+}
+
+.report-box {
+    white-space: pre-wrap;
+}
+
+@media (max-width: 720px) {
+    .page-shell {
+        padding: 28px 14px;
+    }
+
+    .card {
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+    }
+}
